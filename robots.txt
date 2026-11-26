@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://dpgl77.github.io/dpgl_news/sitemap.xml
